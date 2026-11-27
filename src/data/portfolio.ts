@@ -21,13 +21,13 @@ export const navLinks: NavLink[] = [
 ];
 
 export const profile = {
-  name: 'Feni Girma',
+  name: 'Fenet Girma',
   title: 'Frontend & Mobile Developer',
   intro:
     'I build modern, responsive, and user-friendly web and mobile applications. I enjoy transforming ideas into practical digital experiences through clean design and technology.',
   github: 'https://github.com/fenigirma1-cpu',
-  linkedin: 'https://www.linkedin.com/in/',
-  email: 'feni.girma@example.com',
+  linkedin: 'https://www.linkedin.com/in/fenet-girma',
+  email: 'fenigirma1@gmail.com',
 };
 
 export type SocialLink = {
