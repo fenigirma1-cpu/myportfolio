@@ -113,9 +113,11 @@ export function Contact() {
               <ul className="mt-6 space-y-4">
                 <li>
                   <a
-                    href={`mailto:${profile.email}`}
-                    className="flex items-center gap-3 text-sm text-ink-muted transition-colors hover:text-white"
-                  >
+  href={`https://mail.google.com/mail/?view=cm&fs=1&to=${profile.email}`}
+  target="_blank"
+  rel="noopener noreferrer"
+  className="flex items-center gap-3 text-sm text-ink-muted transition-colors hover:text-white"
+>
                     <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-brand-primary/15 text-brand-accent">
                       <Mail size={18} />
                     </span>
